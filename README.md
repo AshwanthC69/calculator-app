@@ -9,8 +9,6 @@ This project demonstrates practical experience with AWS cloud infrastructure, Li
 
 **Application URL:** http://32.237.89.240/
 
-> Replace YOUR-EC2-PUBLIC-IP with your current EC2 public IP address.
-
 ## Project Overview
 
 This project involves developing a basic calculator application and hosting it on an AWS EC2 virtual machine.
